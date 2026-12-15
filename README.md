@@ -71,12 +71,8 @@ The dashboard layout is based on a sample dashboard I used as a reference. I set
 ## Folder structure
 ```
 credit-card-dashboard/
-│
-├── create_tables.sql
-│
+├── Dashboard.png
 ├── README.md
-│
-├── pbi_07 project.pbix
-│
-└── Dashboard.png
+├── create_tables.sql
+└── pbi_07 project.pbix
 ```
